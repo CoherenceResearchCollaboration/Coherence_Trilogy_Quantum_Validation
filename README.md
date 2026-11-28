@@ -1,26 +1,11 @@
 # The Coherence Trilogy — Historical Release
 
-### Kelly B. Heaton & the Coherence Research Collaboration
+> [!IMPORTANT]
+> **Historical archive.** This repository preserves the April 2025 papers, code, and IBM quantum hardware experiments. Its proposed first-principles derivations of atomic constants and its quantum-coherence prediction are not presented as established results.
+>
+> **Current research and status notes:** [Lucerna Veritas Research Archive](https://www.lucernaveritas.ai/research-archive). The original files and release history remain available below.
 
-> Original release: April 2025. Current status: archival / superseded as claim ceiling.
-
-[![View on Substack](https://img.shields.io/badge/Substack-Read%20More-orange)](https://www.thecoherencecode.com/)
-
----
-
-## Status notice
-
-This repository is preserved as a historical release from an early exploratory phase of the Coherence Research Collaboration.
-
-It is **not** the current claim ceiling of the research program. Several claims, derivations, and interpretations in this repository have since been revised, retired, or reclassified under the program’s Determinacy-governed audit process.
-
-The current research home is Lucerna Veritas:
-
-https://www.lucernaveritas.ai/
-
-Please read this repository as part of the public development record of a human–AI research program, not as a current statement of established results.
-
-**The historic record follows. The language, titles, scripts, and paper links below are retained for provenance and should not be read as the current claim ceiling.**
+Kelly B. Heaton and the Coherence Research Collaboration.
 
 ---
 
